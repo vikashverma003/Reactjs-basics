@@ -5,7 +5,9 @@ import Button from "./components/Button";
 import Cards from "./components/Cards";
 import ParentProp from "./components/ParentProp";
 import ToggleTheme from "./components/ToggleTheme";
+import Counters from "./components/Counters";
 
+import ToggleText from "./components/ToggleText";
 const App = () => {
   const onDataChange = (e) => {
     alert("Calling from app js file");
@@ -30,7 +32,9 @@ const App = () => {
         <p>Card footer data</p>
       </Cards> */}
 
-      <ParentProp onDataChange={onDataChange} />
+      {/* <ParentProp onDataChange={onDataChange} /> */}
+      <Counters />
+      <ToggleText />
       <ToggleTheme />
     </div>
   );
